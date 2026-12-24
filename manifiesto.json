@@ -1,11 +1,11 @@
 {
  "app": "Clips Extreme",
- "version": "1.37.2",
- "notas": "Actualizador oficial en GitHub",
+ "version": "1.37.3",
+ "notas": "v1.37.3: vista previa del Editor con cada elemento visual del clip y la portada (título, subtítulos, logo, texto de portada y hook) e imagen de ejemplo que cambia según el formato 9:16/1:1/16:9 y el fondo. Cierre de la app sin diálogo de error.",
  "descargas": {
   "script": {
    "url": "https://raw.githubusercontent.com/060595AI/clips-extreme/main/Clips_Extreme.zip",
-   "sha256": "682245a09f77b041e1277486669043df4fe1ff02bd7144bac4367f5518e359c0"
+   "sha256": "a2f43ecfec39cf77fe957b021b95421a26d8aea4bd95c5672f38bae4a04a6f6c"
   }
  }
 }
