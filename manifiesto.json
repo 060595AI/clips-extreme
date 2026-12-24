@@ -1,12 +1,12 @@
 {
  "app": "Clips Extreme",
- "version": "1.37.5",
+ "version": "1.38.0",
  "fecha": "2026-12-24",
- "notas": "v1.37.5: si tienes una IA conectada, ella genera el título, la descripción y los hashtags desde el contenido del video (sin IA, local desde la transcripción; cada clip dice qué fuente generó sus textos). Imagen de ejemplo realista de podcast en la vista previa, ya no caricatura. La portada/miniatura muestra el texto del título en la previa para ver dónde y cómo quedaría.",
+ "notas": "v1.38.0: tu prompt manda como escribírselo a un asistente. Con IA conectada esa IA lo interpreta sobre la transcripción completa de hasta 60 candidatos; en gratis local, temas con evidencias, negaciones que penalizan y coincidencia 🎯 en cada clip.",
  "descargas": {
   "script": {
    "url": "https://raw.githubusercontent.com/060595AI/clips-extreme/main/Clips_Extreme.zip",
-   "sha256": "80da1f6c8fe760e0d7b33402c987e627b74d074c33905df47483cfa3a194c55f"
+   "sha256": "e30d86deaae1b168f74e66afdc28b064649495629d36d1119511e064b0d8243a"
   }
  }
 }
