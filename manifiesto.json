@@ -1,12 +1,12 @@
 {
  "app": "Clips Extreme",
- "version": "1.37.4",
+ "version": "1.37.5",
  "fecha": "2026-12-24",
- "notas": "v1.37.4: la app compilada (.app/.exe) ya avisa de versiones nuevas y se actualiza sola con Actualizar ahora, sin recompilar. Si no puede aplicar la descarga o falla la comprobación, enseña la causa y el enlace manual en vez de callar. Tus datos no se tocan y puedes volver a la versión anterior.",
+ "notas": "v1.37.5: si tienes una IA conectada, ella genera el título, la descripción y los hashtags desde el contenido del video (sin IA, local desde la transcripción; cada clip dice qué fuente generó sus textos). Imagen de ejemplo realista de podcast en la vista previa, ya no caricatura. La portada/miniatura muestra el texto del título en la previa para ver dónde y cómo quedaría.",
  "descargas": {
   "script": {
    "url": "https://raw.githubusercontent.com/060595AI/clips-extreme/main/Clips_Extreme.zip",
-   "sha256": "a3875f7d2caea131fd1acf0e656cb0dc3371f9d3dfbc00a71c328f5a7467f63a"
+   "sha256": "80da1f6c8fe760e0d7b33402c987e627b74d074c33905df47483cfa3a194c55f"
   }
  }
 }
