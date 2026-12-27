@@ -1,12 +1,12 @@
 {
  "app": "Clips Extreme",
- "version": "1.38.0",
- "fecha": "2026-12-24",
- "notas": "v1.38.0: tu prompt manda como escribírselo a un asistente. Con IA conectada esa IA lo interpreta sobre la transcripción completa de hasta 60 candidatos; en gratis local, temas con evidencias, negaciones que penalizan y coincidencia 🎯 en cada clip.",
+ "version": "1.38.1",
+ "fecha": "2026-12-27",
+ "notas": "v1.38.1 revisión completa: clips pregrabados reparados, YouTube/Safari sin Chrome, prompt negaciones, publicación sin duplicados",
  "descargas": {
   "script": {
    "url": "https://raw.githubusercontent.com/060595AI/clips-extreme/main/Clips_Extreme.zip",
-   "sha256": "e30d86deaae1b168f74e66afdc28b064649495629d36d1119511e064b0d8243a"
+   "sha256": "83b7c4d334bb8c4ddd8eb14ff9cbf965e62a95c3922723bfa608e3ebf4d71506"
   }
  }
 }
