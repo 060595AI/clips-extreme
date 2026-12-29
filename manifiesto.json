@@ -1,12 +1,12 @@
 {
  "app": "Clips Extreme",
- "version": "1.38.1",
- "fecha": "2026-12-27",
- "notas": "v1.38.1 revisión completa: clips pregrabados reparados, YouTube/Safari sin Chrome, prompt negaciones, publicación sin duplicados",
+ "version": "1.39.0",
+ "fecha": "2026-12-29",
+ "notas": "v1.39.0 Brand Kit: paleta de marca hasta 8 colores en selectores y fuente propia .ttf/.otf",
  "descargas": {
   "script": {
    "url": "https://raw.githubusercontent.com/060595AI/clips-extreme/main/Clips_Extreme.zip",
-   "sha256": "83b7c4d334bb8c4ddd8eb14ff9cbf965e62a95c3922723bfa608e3ebf4d71506"
+   "sha256": "0a81603fde11087233f660e2a3f16a5ccc4729f91dab22c694d51cd56ab32642"
   }
  }
 }
